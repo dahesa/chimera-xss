@@ -1,0 +1,5 @@
+aiohttp>=3.8
+beautifulsoup4>=4.12
+playwright>=1.40   # optional; required for DOM checks
+openai>=0.28.0      # optional; only if you use OpenAI integration
+pytest>=7.0         # for unit tests
